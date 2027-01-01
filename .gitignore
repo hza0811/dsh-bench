@@ -1,0 +1,15 @@
+# Local benchmark artifacts and temporary analysis data
+test/
+*.log
+*.tmp
+*.b64
+ct.bin
+*.htm
+*.html
+!skills/**/*.html
+*.png
+*.jpg
+*.jpeg
+*.json
+!package.json
+!skills/**/*.json
